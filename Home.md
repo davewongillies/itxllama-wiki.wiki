@@ -1,1 +1,1 @@
-Welcome to the itxllama wiki!
+Welcome to my personal [ITX-Llama](https://github.com/eivindbohler/itxllama) wiki!
