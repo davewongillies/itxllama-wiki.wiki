@@ -1,6 +1,6 @@
 # Problem
 
-The built in wifi modem on COM2 doesn't work with Hyperterminal
+The built in [wifi modem](https://github.com/TheOldNet/vintage-computer-wifi-modem) on COM2 doesn't work with Hyperterminal
 
 # Solution
 
